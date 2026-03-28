@@ -52,4 +52,4 @@ L'application simule la gestion des notes et des passages d'année en respectant
 ### Compilation
 Le programme nécessite la bibliothèque mathématique standard.
 ```bash
-gcc -o gestion_scolarite main.c -lm
+gcc -o gestion_scolarite SAE1_01.c -lm
